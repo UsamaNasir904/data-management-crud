@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management System</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ===============================
+         Navbar
+    =============================== -->
+
+    <div class="navbar">
+
+        <div class="logo">
+
+            <h2>User Management</h2>
+
+            <p>Manage Users Easily</p>
+
+        </div>
+
+        <div class="buttons">
+            <input
+                type="text"
+                id="searchUser"
+                placeholder="🔍 Search User...">
+
+            <button id="addUserBtn">
+                Add User
+            </button>
+
+            <button id="updateUserBtn">
+                Update User
+            </button>
+
+            <button id="deleteUserBtn">
+                Delete User
+            </button>
+
+            <div id="totalUsers">
+                👥 Total Users : 0
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ===============================
+         Data Table
+    =============================== -->
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Name</th>
+
+                    <th>Email</th>
+
+                    <th>Phone</th>
+
+                    <th>Address</th>
+
+                    <th>City</th>
+
+                    <th>Gender</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="userTableBody">
+
+                <!-- Dynamic Data -->
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- ===============================
+         Add User Popup
+    =============================== -->
+
+    <div id="userModal" class="modal">
+
+        <div class="modal-box">
+
+            <h2>Add New User</h2>
+
+            <form id="userForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter Name">
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter Email">
+
+                <input
+                    type="text"
+                    id="phone"
+                    placeholder="Enter Phone">
+
+                <input
+                    type="text"
+                    id="address"
+                    placeholder="Enter Address">
+
+                <input
+                    type="text"
+                    id="city"
+                    placeholder="Enter City">
+
+                <select id="gender">
+
+                    <option>Select Gender</option>
+
+                    <option>Male</option>
+
+                    <option>Female</option>
+
+                </select>
+
+                <button type="submit">
+
+                    Save User
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- ===============================
+         Update User Popup
+    =============================== -->
+
+    <div id="updateModal" class="modal">
+
+        <div class="modal-box">
+
+            <h2>Update User</h2>
+
+            <form id="updateForm">
+
+                <input
+                    type="text"
+                    id="updateName"
+                    placeholder="Enter Name">
+
+                <input
+                    type="email"
+                    id="updateEmail"
+                    placeholder="Enter Email">
+
+                <input
+                    type="text"
+                    id="updatePhone"
+                    placeholder="Enter Phone">
+
+                <input
+                    type="text"
+                    id="updateAddress"
+                    placeholder="Enter Address">
+
+                <input
+                    type="text"
+                    id="updateCity"
+                    placeholder="Enter City">
+
+                <select id="updateGender">
+
+                    <option>Select Gender</option>
+
+                    <option>Male</option>
+
+                    <option>Female</option>
+
+                </select>
+
+                <button type="submit">
+
+                    Update User
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

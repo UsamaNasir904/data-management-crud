@@ -1,0 +1,483 @@
+/* ===============================
+   Reset
+=============================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===============================
+   Body
+=============================== */
+
+body{
+
+    font-family:Arial, sans-serif;
+
+    background:#eef3f8;
+
+    padding:20px;
+
+}
+
+/* ===============================
+   Navbar
+=============================== */
+
+.navbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:#ffffff;
+
+    padding:15px 22px;
+
+    border-radius:12px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    margin-bottom:20px;
+
+}
+
+/* ===============================
+   Logo
+=============================== */
+
+.logo h2{
+
+    font-size:26px;
+
+    color:#2c3e50;
+
+    margin-bottom:3px;
+
+}
+
+.logo p{
+
+    font-size:13px;
+
+    color:#777;
+
+}
+
+/* ===============================
+   Right Side
+=============================== */
+
+.buttons{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    flex-wrap:wrap;
+
+}
+
+/* ===============================
+   Buttons
+=============================== */
+
+.buttons button{
+
+    border:none;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:14px;
+
+    font-weight:bold;
+
+    padding:10px 18px;
+
+    border-radius:7px;
+
+    transition:.3s;
+
+}
+
+.buttons button:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* Add */
+
+#addUserBtn{
+
+    background:#22c55e;
+
+}
+
+/* Update */
+
+#updateUserBtn{
+
+    background:#f59e0b;
+
+}
+
+/* Delete */
+
+#deleteUserBtn{
+
+    background:#ef4444;
+
+}
+
+/* ===============================
+   Search
+=============================== */
+
+#searchUser{
+
+    width:190px;
+
+    padding:10px 14px;
+
+    border:1px solid #cbd5e1;
+
+    border-radius:7px;
+
+    outline:none;
+
+    font-size:14px;
+
+}
+
+#searchUser:focus{
+
+    border-color:#2563eb;
+
+}
+
+/* ===============================
+   Total Users
+=============================== */
+
+#totalUsers{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:10px 15px;
+
+    border-radius:7px;
+
+    font-size:14px;
+
+    font-weight:bold;
+
+}
+
+/* ===============================
+   Table Container
+=============================== */
+
+.table-container{
+
+    background:white;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+/* ===============================
+   Table
+=============================== */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+th{
+
+    background:#34495e;
+
+    color:white;
+
+    padding:12px;
+
+    font-size:15px;
+
+}
+
+td{
+
+    padding:10px;
+
+    font-size:14px;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+#userTableBody tr{
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#userTableBody tr:hover{
+
+    background:#f5f7fa;
+
+}
+
+/* ===============================
+   Selected Row
+=============================== */
+
+.selectedRow{
+
+    background:#dbeafe !important;
+
+    border-left:4px solid #2563eb;
+
+    font-weight:bold;
+
+}
+/* ===============================
+   Action Buttons
+=============================== */
+
+.updateBtn,
+.deleteBtn{
+
+    border:none;
+
+    color:white;
+
+    padding:6px 12px;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    font-size:13px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+
+}
+
+.updateBtn{
+
+    background:#f59e0b;
+
+    margin-right:5px;
+
+}
+
+.updateBtn:hover{
+
+    background:#d97706;
+
+}
+
+.deleteBtn{
+
+    background:#ef4444;
+
+}
+
+.deleteBtn:hover{
+
+    background:#dc2626;
+
+}
+
+/* ===============================
+   Modal
+=============================== */
+
+.modal{
+
+    display:none;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,.45);
+
+}
+
+.modal-box{
+
+    background:white;
+
+    width:380px;
+
+    padding:20px;
+
+    margin:80px auto;
+
+    border-radius:10px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+}
+
+.modal-box h2{
+
+    margin-bottom:15px;
+
+    color:#2c3e50;
+
+    font-size:22px;
+
+    text-align:center;
+
+}
+
+/* ===============================
+   Form
+=============================== */
+
+input,
+select{
+
+    width:100%;
+
+    padding:10px;
+
+    margin:7px 0;
+
+    border:1px solid #ccc;
+
+    border-radius:6px;
+
+    font-size:14px;
+
+    outline:none;
+
+}
+
+input:focus,
+select:focus{
+
+    border-color:#2563eb;
+
+}
+
+form button{
+
+    width:100%;
+
+    padding:11px;
+
+    margin-top:10px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:bold;
+
+}
+
+form button:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* ===============================
+   Responsive
+=============================== */
+
+@media(max-width:992px){
+
+    .navbar{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:15px;
+
+    }
+
+    .buttons{
+
+        width:100%;
+
+        gap:8px;
+
+    }
+
+    #searchUser{
+
+        width:100%;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    body{
+
+        padding:10px;
+
+    }
+
+    .table-container{
+
+        overflow-x:auto;
+
+    }
+
+    table{
+
+        min-width:850px;
+
+    }
+
+    .modal-box{
+
+        width:95%;
+
+    }
+
+}
